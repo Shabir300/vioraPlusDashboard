@@ -27,7 +27,7 @@ import {
   DragIndicator as DragIndicatorIcon,
 } from '@mui/icons-material';
 import { useTheme } from '@mui/material/styles';
-import { usePipelineData, type PipelineInput, type StageInput } from '@/hooks/usePipelineData';
+import { usePipelineData, type PipelineInput, type StageInput } from '@ours/hooks/usePipelineData';
 
 interface CreatePipelineWithStagesDialogProps {
   open: boolean;

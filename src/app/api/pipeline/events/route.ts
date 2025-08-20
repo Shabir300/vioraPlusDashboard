@@ -1,7 +1,7 @@
 import { NextRequest } from "next/server";
-import { subscribeToOrganization } from "@/lib/realtime";
+import { subscribeToOrganization } from "@ours/lib/realtime";
 import { getServerSession } from "next-auth";
-import { authOptions } from "@/lib/auth";
+import { authOptions } from "@ours/lib/auth";
 
 export const runtime = "nodejs"; // Required for streaming
 

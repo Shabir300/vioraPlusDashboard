@@ -1,7 +1,7 @@
 import { NextRequest } from "next/server";
-import prisma from "@/lib/prisma";
-import { jsonError, jsonOk, requireAuthWithOrg } from "@/lib/api-helpers";
-import { emitPipelineEvent } from "@/lib/realtime";
+import prisma from "@ours/lib/prisma";
+import { jsonError, jsonOk, requireAuthWithOrg } from "@ours/lib/api-helpers";
+import { emitPipelineEvent } from "@ours/lib/realtime";
 
 export async function DELETE(req: NextRequest, { params }: { params: Promise<{ pipelineId: string; cardId: string }> }) {
   const { cardId } = await params;

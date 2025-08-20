@@ -31,13 +31,13 @@ import {
   Delete as DeleteIcon,
 } from '@mui/icons-material';
 import { useRouter } from 'next/navigation';
-import { usePipelineData } from '@/hooks/usePipelineData';
-import CreatePipelineDialog from '@/components/pipeline/CreatePipelineDialog';
-import EditPipelineDialog from '@/components/pipeline/EditPipelineDialog';
-import ConfirmationDialog from '@/components/common/ConfirmationDialog';
-import { useOrganizationId } from '@/context/AuthContext';
-import { useNavigationLoader } from '@/hooks/useNavigationLoader';
-import type { Pipeline } from '@/hooks/usePipelineData';
+import { usePipelineData } from '@ours/hooks/usePipelineData';
+import CreatePipelineDialog from '@ours/components/pipeline/CreatePipelineDialog';
+import EditPipelineDialog from '@ours/components/pipeline/EditPipelineDialog';
+import ConfirmationDialog from '@ours/components/common/ConfirmationDialog';
+import { useOrganizationId } from '@ours/context/AuthContext';
+import { useNavigationLoader } from '@ours/hooks/useNavigationLoader';
+import type { Pipeline } from '@ours/hooks/usePipelineData';
 
 export default function PipelineTabPage() {
   const theme = useTheme();

@@ -11,8 +11,8 @@ import {
   EventClickArg,
   EventContentArg,
 } from "@fullcalendar/core";
-import { useModal } from "@/hooks/useModal";
-import { Modal } from "@/components/ui/modal";
+import { useModal } from "@ours/hooks/useModal";
+import { Modal } from "@ours/components/ui/modal";
 
 interface CalendarEvent extends EventInput {
   extendedProps: {

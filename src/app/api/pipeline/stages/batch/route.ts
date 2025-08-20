@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
-import prisma from '@/lib/prisma';
-import { emitPipelineEvent } from '@/lib/realtime';
-import { requireAuthWithOrg, requireRole } from '@/lib/api-helpers';
+import prisma from '@ours/lib/prisma';
+import { emitPipelineEvent } from '@ours/lib/realtime';
+import { requireAuthWithOrg, requireRole } from '@ours/lib/api-helpers';
 import { OrgRole } from '@prisma/client';
 
 const batchCreateStageSchema = z.object({

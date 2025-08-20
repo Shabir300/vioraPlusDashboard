@@ -1,8 +1,8 @@
-import SignInForm from "@/components/auth/SignInForm";
+import SignInForm from "@ours/components/auth/SignInForm";
 import { Metadata } from "next";
 import { getServerSession } from "next-auth";
 import { redirect } from "next/navigation";
-import { authOptions } from "@/lib/auth";
+import { authOptions } from "@ours/lib/auth";
 
 export const metadata: Metadata = {
   title: "Sign In | Viora",

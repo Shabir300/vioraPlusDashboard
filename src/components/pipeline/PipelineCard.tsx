@@ -23,10 +23,10 @@ import {
   Schedule as ScheduleIcon,
 } from '@mui/icons-material';
 import { useTheme } from '@mui/material/styles';
-import { getPriorityColor } from '@/lib/muiTheme';
+import { getPriorityColor } from '@ours/lib/muiTheme';
 import Link from 'next/link';
 import { useDraggable, useDroppable } from '@dnd-kit/core';
-import type { Client, Card as CardData } from '@/hooks/usePipelineData';
+import type { Client, Card as CardData } from '@ours/hooks/usePipelineData';
 
 interface PipelineCardProps {
   card: CardData;

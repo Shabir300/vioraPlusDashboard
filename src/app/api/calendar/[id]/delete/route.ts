@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { getServerSession } from "next-auth";
-import { authOptions, type AppSession } from "@/lib/auth";
-import prisma from "@/lib/prisma";
+import { authOptions, type AppSession } from "@ours/lib/auth";
+import prisma from "@ours/lib/prisma";
 
 export async function POST(_req: Request, { params }: { params: Promise<{ id: string }> }) {
   try {

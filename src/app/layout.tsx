@@ -1,10 +1,10 @@
 import { IBM_Plex_Sans, IBM_Plex_Mono, Outfit, Inter, Roboto, PT_Sans, Space_Grotesk, Special_Elite } from 'next/font/google';
 import './globals.css';
 
-import { SidebarProvider } from '@/context/SidebarContext';
-import { ThemeProvider } from '@/context/ThemeContext';
-import { AuthProvider } from '@/context/AuthContext';
-import QueryProvider from '@/providers/QueryProvider';
+import { SidebarProvider } from '@ours/context/SidebarContext';
+import { ThemeProvider } from '@ours/context/ThemeContext';
+import { AuthProvider } from '@ours/context/AuthContext';
+import QueryProvider from '@ours/providers/QueryProvider';
 
 const ibmPlexSans = IBM_Plex_Sans({
   subsets: ["latin"],

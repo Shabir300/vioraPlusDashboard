@@ -1,8 +1,8 @@
 import { NextRequest } from "next/server";
-import prisma from "@/lib/prisma";
-import { jsonError, jsonOk, requireAuthWithOrg, requireRole } from "@/lib/api-helpers";
+import prisma from "@ours/lib/prisma";
+import { jsonError, jsonOk, requireAuthWithOrg, requireRole } from "@ours/lib/api-helpers";
 import { OrgRole } from "@prisma/client";
-import { emitPipelineEvent } from "@/lib/realtime";
+import { emitPipelineEvent } from "@ours/lib/realtime";
 
 export async function GET(_req: NextRequest, { params }: { params: Promise<{ pipelineId: string }> }) {
   const { pipelineId } = await params;

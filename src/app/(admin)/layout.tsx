@@ -1,14 +1,14 @@
 "use client";
 
-import { useSidebar } from "@/context/SidebarContext";
-import AppHeader from "@/layout/AppHeader";
-import AppSidebar from "@/layout/AppSidebar";
-import Backdrop from "@/layout/Backdrop";
+import { useSidebar } from "@ours/context/SidebarContext";
+import AppHeader from "@ours/layout/AppHeader";
+import AppSidebar from "@ours/layout/AppSidebar";
+import Backdrop from "@ours/layout/Backdrop";
 import React from "react";
-import { useTheme } from "@/context/ThemeContext";
+import { useTheme } from "@ours/context/ThemeContext";
 import { ThemeProvider as MuiThemeProvider } from "@mui/material/styles";
 import CssBaseline from "@mui/material/CssBaseline";
-import { createMuiThemeFromCssVars } from "@/lib/muiTheme";
+import { createMuiThemeFromCssVars } from "@ours/lib/muiTheme";
 import { useEffect } from "react";
 
 export default function AdminLayout({

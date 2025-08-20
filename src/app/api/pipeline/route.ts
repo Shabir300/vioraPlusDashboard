@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
-import prisma from '@/lib/prisma';
-import { emitPipelineEvent } from '@/lib/realtime';
-import { requireAuthWithOrg } from '@/lib/api-helpers';
+import prisma from '@ours/lib/prisma';
+import { emitPipelineEvent } from '@ours/lib/realtime';
+import { requireAuthWithOrg } from '@ours/lib/api-helpers';
 
 // Validation schemas
 const createStageInputSchema = z.object({

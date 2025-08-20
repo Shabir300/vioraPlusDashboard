@@ -26,7 +26,7 @@ import {
 import { useTheme } from '@mui/material/styles';
 
 
-import { usePipelineData, type PipelineInput } from '@/hooks/usePipelineData';
+import { usePipelineData, type PipelineInput } from '@ours/hooks/usePipelineData';
 
 interface CreatePipelineDialogProps {
   open: boolean;

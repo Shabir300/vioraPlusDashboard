@@ -31,20 +31,20 @@ import {
 } from '@mui/icons-material';
 import { useTheme } from '@mui/material/styles';
 import { useRouter, useSearchParams } from 'next/navigation';
-import { getStageColor, getPriorityColor } from '@/lib/muiTheme';
-import { useOrganizationId } from '@/context/AuthContext';
-import PipelineStage from '@/components/pipeline/PipelineStage';
-import PipelineCard from '@/components/pipeline/PipelineCard';
-import CreateCardDialog from '@/components/pipeline/CreateCardDialog';
-import CreateStageDialog from '@/components/pipeline/CreateStageDialog';
-import EditStageDialog from '@/components/pipeline/EditStageDialog';
-import EditCardDialog from '@/components/pipeline/EditCardDialog';
-import EditPipelineDialog from '@/components/pipeline/EditPipelineDialog';
-import ConfirmationDialog from '@/components/common/ConfirmationDialog';
-import PipelineDetailSkeleton from '@/components/pipeline/PipelineDetailSkeleton';
-import { usePipelineData } from '@/hooks/usePipelineData';
+import { getStageColor, getPriorityColor } from '@ours/lib/muiTheme';
+import { useOrganizationId } from '@ours/context/AuthContext';
+import PipelineStage from '@ours/components/pipeline/PipelineStage';
+import PipelineCard from '@ours/components/pipeline/PipelineCard';
+import CreateCardDialog from '@ours/components/pipeline/CreateCardDialog';
+import CreateStageDialog from '@ours/components/pipeline/CreateStageDialog';
+import EditStageDialog from '@ours/components/pipeline/EditStageDialog';
+import EditCardDialog from '@ours/components/pipeline/EditCardDialog';
+import EditPipelineDialog from '@ours/components/pipeline/EditPipelineDialog';
+import ConfirmationDialog from '@ours/components/common/ConfirmationDialog';
+import PipelineDetailSkeleton from '@ours/components/pipeline/PipelineDetailSkeleton';
+import { usePipelineData } from '@ours/hooks/usePipelineData';
 import { DndContext, DragEndEvent, PointerSensor, useSensor, useSensors } from '@dnd-kit/core';
-import type { Client, Card, Stage, Pipeline } from '@/hooks/usePipelineData';
+import type { Client, Card, Stage, Pipeline } from '@ours/hooks/usePipelineData';
 
 export default function PipelinePage() {
   const theme = useTheme();

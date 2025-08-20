@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
-import prisma from '@/lib/prisma';
+import prisma from '@ours/lib/prisma';
 
 const updateClientSchema = z.object({
   name: z.string().min(1, 'Client name is required'),

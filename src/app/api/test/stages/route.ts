@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import prisma from '@/lib/prisma';
+import prisma from '@ours/lib/prisma';
 
 // Simple test endpoint to create stages without auth for testing
 export async function POST(request: NextRequest) {

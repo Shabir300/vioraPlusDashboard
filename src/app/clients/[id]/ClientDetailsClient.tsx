@@ -31,7 +31,7 @@ import {
 import { useTheme } from '@mui/material/styles';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
-import { getPriorityColor } from '@/lib/muiTheme';
+import { getPriorityColor } from '@ours/lib/muiTheme';
 
 interface Client {
   id: string;

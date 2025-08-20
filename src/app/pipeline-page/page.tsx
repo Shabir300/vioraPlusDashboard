@@ -25,12 +25,12 @@ import {
   DragIndicator as DragIndicatorIcon,
 } from '@mui/icons-material';
 import { useTheme } from '@mui/material/styles';
-import { getStageColor, getPriorityColor } from '@/lib/muiTheme';
-import PipelineStage from '@/components/pipeline/PipelineStage';
-import PipelineCard from '@/components/pipeline/PipelineCard';
-import CreateCardDialog from '@/components/pipeline/CreateCardDialog';
-import CreateStageDialog from '@/components/pipeline/CreateStageDialog';
-import { usePipelineData } from '@/hooks/usePipelineData';
+import { getStageColor, getPriorityColor } from '@ours/lib/muiTheme';
+import PipelineStage from '@ours/components/pipeline/PipelineStage';
+import PipelineCard from '@ours/components/pipeline/PipelineCard';
+import CreateCardDialog from '@ours/components/pipeline/CreateCardDialog';
+import CreateStageDialog from '@ours/components/pipeline/CreateStageDialog';
+import { usePipelineData } from '@ours/hooks/usePipelineData';
 
 // Mock data for demonstration
 const mockStages = [

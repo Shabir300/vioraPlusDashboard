@@ -29,7 +29,7 @@ import {
   CheckCircle as SuccessIcon,
 } from '@mui/icons-material';
 import { useTheme } from '@mui/material/styles';
-import type { Pipeline } from '@/hooks/usePipelineData';
+import type { Pipeline } from '@ours/hooks/usePipelineData';
 
 interface EditPipelineDialogProps {
   open: boolean;

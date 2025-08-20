@@ -19,10 +19,10 @@ import {
   Delete as DeleteIcon,
 } from '@mui/icons-material';
 import { useTheme } from '@mui/material/styles';
-import { getStageColor } from '@/lib/muiTheme';
+import { getStageColor } from '@ours/lib/muiTheme';
 import PipelineCard from './PipelineCard';
 import { useDroppable } from '@dnd-kit/core';
-import type { Client, Card, Stage } from '@/hooks/usePipelineData';
+import type { Client, Card, Stage } from '@ours/hooks/usePipelineData';
 
 interface PipelineStageProps {
   stage: Stage;

@@ -34,7 +34,7 @@ import {
   Edit as EditIcon,
 } from '@mui/icons-material';
 import { useTheme } from '@mui/material/styles';
-import type { Card, Stage } from '@/hooks/usePipelineData';
+import type { Card, Stage } from '@ours/hooks/usePipelineData';
 
 interface BatchOperationsDialogProps {
   open: boolean;

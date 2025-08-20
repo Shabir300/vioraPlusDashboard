@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { z } from 'zod';
-import prisma from '@/lib/prisma';
-import { emitPipelineEvent } from '@/lib/realtime';
+import prisma from '@ours/lib/prisma';
+import { emitPipelineEvent } from '@ours/lib/realtime';
 
 const createCardSchema = z.object({
   title: z.string().min(1, 'Card title is required'),

@@ -1,9 +1,9 @@
 "use client";
 import React from "react";
-import { useTheme } from "@/context/ThemeContext";
+import { useTheme } from "@ours/context/ThemeContext";
 import { ThemeProvider as MuiThemeProvider } from "@mui/material/styles";
 import CssBaseline from "@mui/material/CssBaseline";
-import { createMuiThemeFromCssVars } from "@/lib/muiTheme";
+import { createMuiThemeFromCssVars } from "@ours/lib/muiTheme";
 
 export default function FullWidthPageLayout({
   children,

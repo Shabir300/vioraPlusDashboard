@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import { EcommerceMetrics } from "@/components/ecommerce/EcommerceMetrics";
+import { EcommerceMetrics } from "@ours/components/ecommerce/EcommerceMetrics";
 import React from "react";
-import MonthlyTarget from "@/components/ecommerce/MonthlyTarget";
-import MonthlySalesChart from "@/components/ecommerce/MonthlySalesChart";
-import StatisticsChart from "@/components/ecommerce/StatisticsChart";
-import RecentOrders from "@/components/ecommerce/RecentOrders";
-import DemographicCard from "@/components/ecommerce/DemographicCard";
+import MonthlyTarget from "@ours/components/ecommerce/MonthlyTarget";
+import MonthlySalesChart from "@ours/components/ecommerce/MonthlySalesChart";
+import StatisticsChart from "@ours/components/ecommerce/StatisticsChart";
+import RecentOrders from "@ours/components/ecommerce/RecentOrders";
+import DemographicCard from "@ours/components/ecommerce/DemographicCard";
 
 export const metadata: Metadata = {
   title:

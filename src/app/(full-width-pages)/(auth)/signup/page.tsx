@@ -1,8 +1,8 @@
-import SignUpForm from "@/components/auth/SignUpForm";
+import SignUpForm from "@ours/components/auth/SignUpForm";
 import { Metadata } from "next";
 import { getServerSession } from "next-auth";
 import { redirect } from "next/navigation";
-import { authOptions } from "@/lib/auth";
+import { authOptions } from "@ours/lib/auth";
 
 export const metadata: Metadata = {
   title: "Sign Up | Viora",

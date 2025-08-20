@@ -1,4 +1,4 @@
-import prisma from "@/lib/prisma";
+import prisma from "@ours/lib/prisma";
 import bcrypt from "bcryptjs";
 import { NextResponse } from "next/server";
 
