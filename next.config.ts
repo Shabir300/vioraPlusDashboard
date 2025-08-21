@@ -14,7 +14,17 @@ const nextConfig: NextConfig = {
     return config;
   },
   serverExternalPackages: ['@prisma/client'],
-  output: 'standalone'
+  output: 'standalone',
+  async rewrites() {
+  return [
+    {
+      source: "/external/api/:path*",
+      destination: "http://localhost:3000/api/:path*", // Forward only external API
+    },
+  ];
+}
+
+
 };
 
 export default nextConfig;
