@@ -19,7 +19,7 @@ const updateClientSchema = z.object({
   valueUsd: z.number().int().min(0).optional(),
 });
 
-// GET /api/clients - Get clients for an organization
+// GET /api/clients - Get clients for an organization (original minimal API)
 export async function GET(request: NextRequest) {
   try {
     const { searchParams } = new URL(request.url);

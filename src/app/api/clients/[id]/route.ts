@@ -61,18 +61,18 @@ export async function PUT(
     const validatedData = updateClientSchema.parse(body);
 
     // Check if email is already taken by another client in the same organization
-    const existingClient = await prisma.client.findFirst({
-      where: {
-        email: validatedData.email,
-        id: { not: id },
-        organizationId: {
-          // We need to get the organizationId from the existing client
-          // This is a bit complex, so we'll do it in two steps
+    let emailConflict = null as null | { id: string };
+    if (validatedData.email) {
+      emailConflict = await prisma.client.findFirst({
+        where: {
+          email: validatedData.email,
+          id: { not: id },
         },
-      },
-    });
+        select: { id: true },
+      });
+    }
 
-    if (existingClient) {
+    if (emailConflict) {
       return NextResponse.json(
         { error: 'Email is already taken by another client' },
         { status: 400 }
